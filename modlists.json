@@ -20,23 +20,23 @@
     "links": {
       "image": "https://raw.githubusercontent.com/AeloveRim/TahrovinGrit/main/img/Tahrovin.png",
       "readme": "https://aeloverim.github.io",
-      "download": "https://authored-files.wabbajack.org/Tahrovin%20-%20Grit.wabbajack_27c2caed-d065-4eb8-9acf-992ce07b72b9",
+      "download": "https://authored-files.wabbajack.org/Tahrovin%20-%20Grit.wabbajack_1619aae7-3189-46a5-923e-47c96950282e",
       "machineURL": "tahrovingrit",
       "discordURL": "https://discord.gg/iammodlist",
 	  "websiteURL": "https://aeloverim.github.io"
     },
     "download_metadata": {
-		"Hash":"Ig2hH73wODk=",
-		"Size":407479992,
-		"NumberOfArchives":1155,
-		"SizeOfArchives":123919817578,
-		"NumberOfInstalledFiles":397483,
-		"SizeOfInstalledFiles":262227213558,
-		"TotalSize":386147031136
+		"Hash":"Md+EUeNRFb0=",
+		"Size":407079135,
+		"NumberOfArchives":1153,
+		"SizeOfArchives":123964913754,
+		"NumberOfInstalledFiles":397584,
+		"SizeOfInstalledFiles":262622459487,
+		"TotalSize":386587373241
 	},
-    "version": "2.1.1",
+    "version": "2.1.2",
     "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2026-10-28T13:00:00.0000000Z",
+    "dateUpdated": "2026-11-11T00:40:00.0000000Z",
     "repositoryName": ""
   },
   {
