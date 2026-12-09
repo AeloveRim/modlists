@@ -60,27 +60,25 @@
     "links": {
       "image": "https://raw.githubusercontent.com/AeloveRim/SpiritOfGrit/refs/heads/main/img/SpiritFinal2.png",
       "readme": "https://aeloverim.github.io/SpiritOfGrit/",
-      "download": "https://authored-files.wabbajack.org/Spirit%20of%20Grit.wabbajack_c5bfc8c0-aff4-4878-a9d3-e80296b06bfb",
+      "download": "https://authored-files.wabbajack.org/Spirit%20of%20Grit.wabbajack_29bcaef7-024a-4448-b5a6-6ddc59fe3a3f",
       "machineURL": "spiritofgrit",
       "discordURL": "https://discord.gg/iammodlist",
 	  "websiteURL": "https://aeloverim.github.io/SpiritOfGrit"
     },
     "download_metadata": {
-		"Hash":"ybFQ8RwVizM=",
-		"Size":374734145,
-		"NumberOfArchives":957,
-		"SizeOfArchives":94436272272,
-		"NumberOfInstalledFiles":193727,
-		"SizeOfInstalledFiles":193490755917,
-		"TotalSize":287927028189
+		"Hash":"LIazuCHPV2g=",
+		"Size":397835578,
+		"NumberOfArchives":967,
+		"SizeOfArchives":97196623617,
+		"NumberOfInstalledFiles":195574,
+		"SizeOfInstalledFiles":198104361319,
+		"TotalSize":295300984936
 	},
-    "version": "2.1.1",
+    "version": "2.2.2",
     "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2026-10-29T13:00:00.0000000Z",
+    "dateUpdated": "2026-12-09T13:00:00.0000000Z",
     "repositoryName": ""
   }
 ]
-
-
 
 
